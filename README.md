@@ -1,14 +1,16 @@
-# Weave Incremental Reading
+# Dendro
+
+Dendro is a fork of [Weave Incremental Reading](https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading) by Rabbit (zhuzhige), licensed under GPL-3.0.
 
 <p>
-<a href="https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading/releases"><img alt="downloads" src="https://img.shields.io/github/downloads/zhuzhige123/Obsidian-Weave-incremental-reading/total"></a>
-<a href="https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading/releases"><img alt="release" src="https://img.shields.io/github/v/release/zhuzhige123/Obsidian-Weave-incremental-reading?display_name=tag&label=release"></a>
-<a href="./LICENSE"><img alt="license" src="https://img.shields.io/github/license/zhuzhige123/Obsidian-Weave-incremental-reading"></a>
+<a href="https://github.com/DendroLearning/Obsidian-Dendro/releases"><img alt="downloads" src="https://img.shields.io/github/downloads/DendroLearning/Obsidian-Dendro/total"></a>
+<a href="https://github.com/DendroLearning/Obsidian-Dendro/releases"><img alt="release" src="https://img.shields.io/github/v/release/DendroLearning/Obsidian-Dendro?display_name=tag&label=release"></a>
+<a href="./LICENSE"><img alt="license" src="https://img.shields.io/github/license/DendroLearning/Obsidian-Dendro"></a>
 <a href="https://obsidian.md/plugins?search=weave%20incremental"><img alt="Obsidian Plugin" src="https://img.shields.io/badge/Obsidian-Plugin-blue?logo=obsidian&logoColor=white"></a>
-<a href="https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/zhuzhige123/Obsidian-Weave-incremental-reading"></a>
+<a href="https://github.com/DendroLearning/Obsidian-Dendro/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/DendroLearning/Obsidian-Dendro"></a>
 </p>
 
-**Weave Incremental Reading** 是面向 Obsidian 的**独立**增量阅读插件：把 Markdown、块引用、PDF、Canvas、网页、EPUB 等来源整理为带溯源的**阅读点**，用**专题（`.irdeck`）**分组，用**增量阅读日历**按日推进。打开条目即可回跳原文续读；进度与专题以库内文件保存，数据留在本地。
+**Dendro** 是面向 Obsidian 的**独立**增量阅读插件：把 Markdown、块引用、PDF、Canvas、网页、EPUB 等来源整理为带溯源的**阅读点**，用**专题（`.irdeck`）**分组，用**增量阅读日历**按日推进。打开条目即可回跳原文续读；进度与专题以库内文件保存，数据留在本地。
 
 **界面语言：** 简体中文 · 繁體中文 · English · 日本語 · 한국어 · Русский（其它语言后续支持）
 
@@ -72,7 +74,7 @@
 
 > 图例：✅ 已包含 · 🔒 需启用高级支持
 
-- **启用高级支持**：在 **设置 → Weave Incremental Reading → 授权** 中激活。本插件高级支持**不单独售卖**，随 [Weave 系列激活码](https://obsidian-weave.xyz/#pricing) 一并提供；若已安装并激活 **Weave Review（主插件）**，也可继承授权。
+- **启用高级支持**：在 **设置 → Dendro → 授权** 中激活。本插件高级支持**不单独售卖**，随 [Weave 系列激活码](https://obsidian-weave.xyz/#pricing) 一并提供；若已安装并激活 **Weave Review（主插件）**，也可继承授权。
 - 未激活时，高级入口会明确提示或显示为带锁预览（可在设置中开启「高级功能预览」）；基础流程不受影响。
 
 ---
@@ -117,23 +119,23 @@
 
 #### 方式一：从 Release 安装（推荐）
 
-1. 打开 [Releases](https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading/releases)，下载最新版本附件
+1. 打开 [Releases](https://github.com/DendroLearning/Obsidian-Dendro/releases)，下载最新版本附件
 2. 在知识库中创建目录：
 
 ```text
-.obsidian/plugins/weave-incremental-reading/
+.obsidian/plugins/dendro/
 ```
 
 3. 将**同一次** Release 中的 `main.js`、`manifest.json`、`styles.css` 放入该目录
-4. 在 **设置 → 社区插件** 中启用 **Weave Incremental Reading**
+4. 在 **设置 → 社区插件** 中启用 **Dendro**
 
 #### 方式二：通过 BRAT
 
-使用 [BRAT](https://github.com/TfTHacker/obsidian42-brat) 时，添加本仓库并选择 **Weave Incremental Reading** 跟踪更新。
+使用 [BRAT](https://github.com/TfTHacker/obsidian42-brat) 时，添加本仓库并选择 **Dendro** 跟踪更新。
 
 #### 方式三：社区插件目录
 
-若已上架社区目录，可在 **设置 → 社区插件 → 浏览** 中搜索 **Weave Incremental Reading** 安装与更新。
+若已上架社区目录，可在 **设置 → 社区插件 → 浏览** 中搜索 **Dendro** 安装与更新。
 
 #### 系统要求
 
@@ -174,7 +176,7 @@ Weave 系列共有三款插件，围绕 **读 → 记 → 排 → 复习** 组�
 
 | 插件 | 职责 |
 |------|------|
-| **Weave Incremental Reading**（本插件） | 阅读点、专题、日历调度、续读与来源回跳 |
+| **Dendro**（本插件） | 阅读点、专题、日历调度、续读与来源回跳 |
 | **Weave Review**（主插件） | 记忆牌组、题库、摘录制卡、FSRS 复习 |
 | **Weave EPUB Reader** | 库内 EPUB 阅读、摘录与章节定位 |
 
@@ -224,7 +226,7 @@ Weave 系列共有三款插件，围绕 **读 → 记 → 排 → 复习** 组�
 
 #### 8. 如何激活？订阅还是买断？
 
-高级支持为**一次性买断**（永久授权、邮箱绑定、支持五台设备），不是按月订阅。本插件**不单独售卖**，请购买 [Weave 系列激活码](https://obsidian-weave.xyz/#pricing)；购后三款高级支持一并可用。若已激活 Weave Review，也可在本插件中继承授权。激活入口：**设置 → Weave Incremental Reading → 授权**。更多问答见官网：[常见问题](https://obsidian-weave.xyz/tutorials.html#ir-faq)。有问题可发邮件：tutaoyuan8@outlook.com。
+高级支持为**一次性买断**（永久授权、邮箱绑定、支持五台设备），不是按月订阅。本插件**不单独售卖**，请购买 [Weave 系列激活码](https://obsidian-weave.xyz/#pricing)；购后三款高级支持一并可用。若已激活 Weave Review，也可在本插件中继承授权。激活入口：**设置 → Dendro → 授权**。更多问答见官网：[常见问题](https://obsidian-weave.xyz/tutorials.html#ir-faq)。有问题可发邮件：tutaoyuan8@outlook.com。
 
 #### 9. 目前支持哪些界面语言？
 
@@ -237,7 +239,7 @@ Weave 系列共有三款插件，围绕 **读 → 记 → 排 → 复习** 组�
 | 资源 | 链接 |
 |------|------|
 | 更新日志 | [CHANGELOG.md](CHANGELOG.md) |
-| 问题反馈 | [Issues](https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading/issues) |
+| 问题反馈 | [Issues](https://github.com/DendroLearning/Obsidian-Dendro/issues) |
 | 许可证 | [GPL-3.0-or-later](LICENSE) |
 
 ---
@@ -260,7 +262,7 @@ Weave 系列共有三款插件，围绕 **读 → 记 → 排 → 复习** 组�
 
 ### Overview
 
-**Weave Incremental Reading** is a **standalone** Obsidian plugin for incremental reading.
+**Dendro** is a **standalone** Obsidian plugin for incremental reading.
 
 It gathers Markdown, block refs, PDF, Canvas, web pages, EPUB, and more into traceable **reading points**, groups them in **topics (`.irdeck`)**, and advances them with an **incremental reading calendar**. Open an item to jump back to the source and continue. Progress and topics live as vault files; your data stays local.
 
@@ -305,7 +307,7 @@ The calendar and Markdown reading-point workflow are **free** and cover everyday
 
 > Legend: ✅ included · 🔒 requires Premium support
 
-- **Enable Premium support**: activate under **Settings → Weave Incremental Reading → License**. Premium for this plugin is **not sold separately**—it comes with the [Weave series activation code](https://obsidian-weave.xyz/#pricing). If **Weave Review** (main plugin) is installed and activated, authorization can also be inherited.
+- **Enable Premium support**: activate under **Settings → Dendro → License**. Premium for this plugin is **not sold separately**—it comes with the [Weave series activation code](https://obsidian-weave.xyz/#pricing). If **Weave Review** (main plugin) is installed and activated, authorization can also be inherited.
 - Locked entries show a clear prompt or lock preview (enable **Premium feature preview** in settings). The core flow still works without a license.
 
 ---
@@ -350,23 +352,23 @@ See: [Settings](https://obsidian-weave.xyz/tutorials.html#ir-settings).
 
 #### Option 1: Install from Releases (recommended)
 
-1. Open [Releases](https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading/releases) and download the latest assets
+1. Open [Releases](https://github.com/DendroLearning/Obsidian-Dendro/releases) and download the latest assets
 2. Create this folder in your vault:
 
 ```text
-.obsidian/plugins/weave-incremental-reading/
+.obsidian/plugins/dendro/
 ```
 
 3. Copy `main.js`, `manifest.json`, and `styles.css` from the **same** release into that folder
-4. Enable **Weave Incremental Reading** under **Settings → Community plugins**
+4. Enable **Dendro** under **Settings → Community plugins**
 
 #### Option 2: Track with BRAT
 
-If you use [BRAT](https://github.com/TfTHacker/obsidian42-brat), add this repository and select **Weave Incremental Reading**.
+If you use [BRAT](https://github.com/TfTHacker/obsidian42-brat), add this repository and select **Dendro**.
 
 #### Option 3: Community Plugins directory
 
-If listed, search for **Weave Incremental Reading** under **Settings → Community plugins → Browse**.
+If listed, search for **Dendro** under **Settings → Community plugins → Browse**.
 
 #### Requirements
 
@@ -407,7 +409,7 @@ There are exactly three Weave plugins. They compose around **read → capture �
 
 | Plugin | Responsibility |
 |--------|----------------|
-| **Weave Incremental Reading** (this plugin) | Reading points, topics, calendar scheduling, resume and source navigation |
+| **Dendro** (this plugin) | Reading points, topics, calendar scheduling, resume and source navigation |
 | **Weave Review** (main plugin) | Memory decks, question banks, excerpt-to-card, FSRS review |
 | **Weave EPUB Reader** | In-vault EPUB reading, excerpts, and chapter location |
 
@@ -457,7 +459,7 @@ Use **Add link** for everyday single items. Use **Import reading materials** to 
 
 #### 8. How do I activate? Subscription or one-time?
 
-Premium support is a **one-time purchase** (permanent license, email binding, up to five devices), not a monthly subscription. This plugin is **not sold separately**—buy the [Weave series activation code](https://obsidian-weave.xyz/#pricing); all three plugins’ Premium support are included. If Weave Review is already activated, this plugin can inherit authorization. Activate under **Settings → Weave Incremental Reading → License**. More Q&A: [FAQ](https://obsidian-weave.xyz/tutorials.html#ir-faq). Email: tutaoyuan8@outlook.com.
+Premium support is a **one-time purchase** (permanent license, email binding, up to five devices), not a monthly subscription. This plugin is **not sold separately**—buy the [Weave series activation code](https://obsidian-weave.xyz/#pricing); all three plugins’ Premium support are included. If Weave Review is already activated, this plugin can inherit authorization. Activate under **Settings → Dendro → License**. More Q&A: [FAQ](https://obsidian-weave.xyz/tutorials.html#ir-faq). Email: tutaoyuan8@outlook.com.
 
 #### 9. Which UI languages are supported?
 
@@ -470,7 +472,7 @@ Currently: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, a
 | Resource | Link |
 |----------|------|
 | Changelog | [CHANGELOG.md](CHANGELOG.md) |
-| Issues | [Issues](https://github.com/zhuzhige123/Obsidian-Weave-incremental-reading/issues) |
+| Issues | [Issues](https://github.com/DendroLearning/Obsidian-Dendro/issues) |
 | License | [GPL-3.0-or-later](LICENSE) |
 
 ---

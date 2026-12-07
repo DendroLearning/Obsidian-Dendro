@@ -3,7 +3,7 @@
     {
       "title": "What this plugin is",
       "paragraphs": [
-        "Weave Incremental Reading turns “read later” into a sustainable queue: materials from Markdown, PDF, Canvas, web pages, and EPUB become schedulable reading points you can resume and jump back to.",
+        "Dendro turns “read later” into a sustainable queue: materials from Markdown, PDF, Canvas, web pages, and EPUB become schedulable reading points you can resume and jump back to.",
         "It is a standalone incremental-reading controller. It can work with the Weave main plugin and Weave Reader, and also works on its own."
       ]
     },
@@ -92,7 +92,7 @@
       "listGroups": [
         {
           "items": [
-            "Settings: Settings → Weave Incremental Reading → Advanced scheduling → Tag group manager.",
+            "Settings: Settings → Dendro → Advanced scheduling → Tag group manager.",
             "Calendar: reading-point context menu → Tag group (view or switch).",
             "Tag groups are premium; until the feature is stable, prefer topics, priority, and basic scheduling to keep reading moving."
           ]
@@ -218,7 +218,7 @@
       "listGroups": [
         {
           "items": [
-            "Configure: Settings → Weave Incremental Reading → Basic → Subscribe clipping folders (add rules, choose folders, bind topics, initial schedule mode, bulk confirm threshold).",
+            "Configure: Settings → Dendro → Basic → Subscribe clipping folders (add rules, choose folders, bind topics, initial schedule mode, bulk confirm threshold).",
             "Manual sync: calendar More → Update subscribed folders, or the command “Update subscribed folders”.",
             "Background sync also runs on plugin startup and relevant vault file changes.",
             "Folder subscription is premium: without activation the entry may be hidden, or shown locked if “Show advanced feature preview” is on."
@@ -318,7 +318,7 @@
       "title": "What Weave is",
       "paragraphs": [
         "Weave is a set of Obsidian plugins organized around read → capture → schedule → review.",
-        "Weave Reader handles in-vault reading and excerpts; the Weave main plugin handles decks, quizzes, and card creation; Weave Incremental Reading (this plugin) handles the reading queue and calendar."
+        "Weave Reader handles in-vault reading and excerpts; the Weave main plugin handles decks, quizzes, and card creation; Dendro (this plugin) handles the reading queue and calendar."
       ],
       "listGroups": [
         {
@@ -326,13 +326,13 @@
           "items": [
             "Weave Reader: read books in Obsidian, manage highlights/excerpts, and link with notes, Canvas, and decks.",
             "Weave main plugin: turn any source excerpt into traced memory cards, manage them in multiple views, and review with FSRS.",
-            "Weave Incremental Reading: turn “read later” into a reading-point queue scheduled by topics and a month calendar."
+            "Dendro: turn “read later” into a reading-point queue scheduled by topics and a month calendar."
           ]
         }
       ]
     },
     {
-      "title": "Weave Incremental Reading (this plugin)",
+      "title": "Dendro (this plugin)",
       "paragraphs": [
         "Built for “collected too much, opened too many books, finished too little”: advance reading points on a calendar instead of relying on willpower alone."
       ],

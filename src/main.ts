@@ -534,7 +534,7 @@ export default class StandaloneIncrementalReadingPlugin
 			["irdeck"],
 			VIEW_TYPE_IRDECK,
 			"[Standalone IR]",
-			"Weave Incremental Reading ",
+			"Dendro ",
 		);
 		this.workspaceViewsRegistered = true;
 	}

@@ -45,7 +45,7 @@ export class StandaloneIRSettingsTab extends PluginSettingTab {
 	 */
 	getSettingDefinitions(): IRSettingDefinition[] {
 		const pluginName =
-			this.plugin.manifest?.name || "Weave Incremental Reading";
+			this.plugin.manifest?.name || "Dendro";
 		const pluginDescription =
 			this.plugin.manifest?.description ||
 			"Incremental reading settings for topics, scheduling, and source tracing.";

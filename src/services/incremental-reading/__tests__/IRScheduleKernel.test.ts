@@ -260,7 +260,7 @@ describe("IRScheduleKernel deck identifier compatibility", () => {
 			createStandaloneIRTestApp({
 				plugins: {
 					getPlugin: vi.fn((id: string) =>
-						id === "weave-incremental-reading"
+						id === "dendro"
 							? {
 									readingMaterialManager: {
 										getAllMaterials: vi.fn(async () => [

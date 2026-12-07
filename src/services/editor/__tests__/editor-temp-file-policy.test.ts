@@ -44,10 +44,10 @@ describe("editor-temp-file-policy", () => {
 		const vaultEditorDir = `${DEFAULT_IR_DATA_ROOT}/editor`;
 
 		expect(getPluginEditorTempDir(defaultApp)).toBe(
-			".obsidian/plugins/weave-incremental-reading/cache/editor-temp",
+			".obsidian/plugins/dendro/cache/editor-temp",
 		);
 		expect(getPluginEditorTempDir(customApp)).toBe(
-			"custom-config/plugins/weave-incremental-reading/cache/editor-temp",
+			"custom-config/plugins/dendro/cache/editor-temp",
 		);
 		expect(getVaultEditorTempDir(defaultApp)).toBe(vaultEditorDir);
 		expect(getVaultEditorTempDir(customApp)).toBe("My IR Data/editor");
@@ -97,7 +97,7 @@ describe("editor-temp-file-policy", () => {
 			vault: { configDir: ".obsidian" },
 			plugins: {
 				plugins: {
-					"weave-incremental-reading": {
+					"dendro": {
 						settings: { weaveParentFolder: "Map IR Root" },
 					},
 				},
@@ -137,7 +137,7 @@ describe("editor-temp-file-policy", () => {
 		expect(
 			isPluginCacheModalEditorPermanentFilePath(
 				app,
-				".obsidian/plugins/weave-incremental-reading/cache/editor-temp/modal-editor-permanent-2.md",
+				".obsidian/plugins/dendro/cache/editor-temp/modal-editor-permanent-2.md",
 			),
 		).toBe(true);
 		expect(

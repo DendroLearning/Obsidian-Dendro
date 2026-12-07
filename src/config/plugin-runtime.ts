@@ -1,7 +1,7 @@
 import manifest from "../../manifest.json";
-import type { LicensedProduct } from "../types/license";
+import { LICENSED_PRODUCTS } from "../utils/license-state";
 
-export const CURRENT_PLUGIN_ID = manifest.id as LicensedProduct;
+export const CURRENT_PLUGIN_ID = manifest.id;
 export const CURRENT_PLUGIN_NAME = manifest.name;
 export const CURRENT_PLUGIN_VERSION = manifest.version;
 export const CURRENT_PLUGIN_DISPLAY_VERSION = `v${CURRENT_PLUGIN_VERSION}`;
@@ -29,7 +29,7 @@ export const LEGACY_WEAVE_PRODUCT_IDS = new Set<string>([
 
 export const SUPPORTED_ACTIVATION_PRODUCT_IDS = new Set<string>([
 	...LEGACY_WEAVE_PRODUCT_IDS,
-	CURRENT_PLUGIN_ID,
+	LICENSED_PRODUCTS.IR,
 ]);
 
 export const LICENSE_PUBLIC_KEY = `-----BEGIN PUBLIC KEY-----

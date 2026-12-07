@@ -50,7 +50,7 @@ describe("IRDueDateIndexService invalidateAsync", () => {
 		await service.invalidateAsync();
 
 		const diskPath =
-			".obsidian/plugins/weave-incremental-reading/cache/incremental-reading/ir-due-date-index.json";
+			".obsidian/plugins/dendro/cache/incremental-reading/ir-due-date-index.json";
 		const written = store.get(diskPath);
 		expect(written).toBeTruthy();
 		const parsed = JSON.parse(written!);
@@ -112,7 +112,7 @@ describe("IRDueDateIndexService warmDiskCache", () => {
 
 	it("warms from disk without rebuilding from schedule index", async () => {
 		const diskPath =
-			".obsidian/plugins/weave-incremental-reading/cache/incremental-reading/ir-due-date-index.json";
+			".obsidian/plugins/dendro/cache/incremental-reading/ir-due-date-index.json";
 		const dateKey = "2026-06-20";
 		const { app } = createMemoryApp({
 			[diskPath]: JSON.stringify({
@@ -153,7 +153,7 @@ describe("IRDueDateIndexService warmDiskCache", () => {
 		expect(await service.getPointIdsForDate(dateKey)).toEqual(["chunk-mem"]);
 		expect(write).not.toHaveBeenCalled();
 		const diskPath =
-			".obsidian/plugins/weave-incremental-reading/cache/incremental-reading/ir-due-date-index.json";
+			".obsidian/plugins/dendro/cache/incremental-reading/ir-due-date-index.json";
 		expect(store.has(diskPath)).toBe(false);
 	});
 
@@ -178,7 +178,7 @@ describe("IRDueDateIndexService warmDiskCache", () => {
 		expect(await service.getPointIdsForDate(dateKey)).toEqual(["chunk-1"]);
 		expect(rebuildSpy).not.toHaveBeenCalled();
 		const diskPath =
-			".obsidian/plugins/weave-incremental-reading/cache/incremental-reading/ir-due-date-index.json";
+			".obsidian/plugins/dendro/cache/incremental-reading/ir-due-date-index.json";
 		expect(store.has(diskPath)).toBe(true);
 	});
 
@@ -186,7 +186,7 @@ describe("IRDueDateIndexService warmDiskCache", () => {
 		const nextRep = Date.parse("2026-07-16T12:00:00.000Z");
 		const dateKey = formatDueDateKeyFromTimestamp(nextRep)!;
 		const diskPath =
-			".obsidian/plugins/weave-incremental-reading/cache/incremental-reading/ir-due-date-index.json";
+			".obsidian/plugins/dendro/cache/incremental-reading/ir-due-date-index.json";
 		const { app, store } = createMemoryApp({
 			[diskPath]: JSON.stringify(
 				{

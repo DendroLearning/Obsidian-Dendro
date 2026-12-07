@@ -101,7 +101,7 @@
   });
 
   let pluginVersion = $derived.by(() => plugin.manifest?.version || "-");
-  let pluginDisplayName = $derived.by(() => plugin.manifest?.name ?? "Weave Incremental Reading");
+  let pluginDisplayName = $derived.by(() => plugin.manifest?.name ?? "Dendro");
   let pluginDisplayVersion = $derived.by(() =>
     pluginVersion === "-" ? pluginVersion : `v${pluginVersion}`,
   );

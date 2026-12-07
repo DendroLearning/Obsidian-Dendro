@@ -3,7 +3,7 @@
     {
       "title": "이 플러그인은 무엇인가",
       "paragraphs": [
-        "Weave Incremental Reading은 「나중에 읽기」를 지속 가능한 큐로 바꿉니다. Markdown, PDF, Canvas, 웹 페이지, EPUB 등의 자료를 스케줄 가능한 읽기 포인트로 만들어 이어 읽고 원문으로 돌아갈 수 있습니다.",
+        "Dendro는 「나중에 읽기」를 지속 가능한 큐로 바꿉니다. Markdown, PDF, Canvas, 웹 페이지, EPUB 등의 자료를 스케줄 가능한 읽기 포인트로 만들어 이어 읽고 원문으로 돌아갈 수 있습니다.",
         "독립형 증분 읽기 컨트롤러입니다. Weave 메인 플러그인 및 Weave Reader와 함께 사용할 수 있으며, 단독으로도 동작합니다."
       ]
     },
@@ -90,7 +90,7 @@
       "listGroups": [
         {
           "items": [
-            "설정: 설정 → Weave Incremental Reading → 고급 스케줄링 → 태그 그룹 관리자.",
+            "설정: 설정 → Dendro → 고급 스케줄링 → 태그 그룹 관리자.",
             "캘린더: 읽기 포인트 컨텍스트 메뉴 → 태그 그룹(보기 또는 전환).",
             "태그 그룹은 프리미엄 기능입니다. 기능이 안정화될 때까지는 토픽, 우선순위, 기본 스케줄링을 사용해 읽기를 계속 진행하는 것을 권장합니다."
           ]
@@ -216,7 +216,7 @@
       "listGroups": [
         {
           "items": [
-            "구성: 설정 → Weave Incremental Reading → Basic → Subscribe clipping folders(규칙 추가, 폴더 선택, 토픽 연결, 초기 스케줄 모드, 일괄 확인 임계값).",
+            "구성: 설정 → Dendro → Basic → Subscribe clipping folders(규칙 추가, 폴더 선택, 토픽 연결, 초기 스케줄 모드, 일괄 확인 임계값).",
             "수동 동기화: 캘린더 더 보기 → Update subscribed folders, 또는 명령 「Update subscribed folders」.",
             "플러그인 시작 및 관련 Vault 파일 변경 시 백그라운드 동기화도 실행됩니다.",
             "폴더 구독은 프리미엄 기능입니다. 활성화하지 않으면 진입점이 숨겨지거나, 「Show advanced feature preview」가 켜져 있으면 잠금 표시로 나타날 수 있습니다."
@@ -316,7 +316,7 @@
       "title": "Weave란",
       "paragraphs": [
         "Weave는 읽기 → 캡처 → 스케줄 → 복습을 중심으로 구성된 Obsidian 플러그인 모음입니다.",
-        "Weave Reader는 Vault 내 읽기와 발췌를 담당하고, Weave 메인 플러그인은 덱, 퀴즈, 카드 생성을 담당하며, Weave Incremental Reading(이 플러그인)은 읽기 큐와 캘린더를 담당합니다."
+        "Weave Reader는 Vault 내 읽기와 발췌를 담당하고, Weave 메인 플러그인은 덱, 퀴즈, 카드 생성을 담당하며, Dendro(이 플러그인)은 읽기 큐와 캘린더를 담당합니다."
       ],
       "listGroups": [
         {
@@ -324,13 +324,13 @@
           "items": [
             "Weave Reader: Obsidian에서 책 읽기, 하이라이트/발췌 관리, 노트·Canvas·덱과 연결.",
             "Weave 메인 플러그인: 모든 출처 발췌를 추적 가능한 기억 카드로 변환, 여러 보기에서 관리, FSRS로 복습.",
-            "Weave Incremental Reading: 「나중에 읽기」를 토픽과 월간 캘린더로 스케줄되는 읽기 포인트 큐로 전환."
+            "Dendro: 「나중에 읽기」를 토픽과 월간 캘린더로 스케줄되는 읽기 포인트 큐로 전환."
           ]
         }
       ]
     },
     {
-      "title": "Weave Incremental Reading (이 플러그인)",
+      "title": "Dendro (이 플러그인)",
       "paragraphs": [
         "「너무 많이 모았고, 너무 많은 책을 열었지만, 끝까지 읽은 것은 적다」는 상황을 위해 설계되었습니다. 의지만으로 버티지 않고 캘린더에서 읽기 포인트를 진행합니다."
       ],
